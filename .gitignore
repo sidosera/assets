@@ -2,11 +2,17 @@
 
 # dependencies
 /node_modules
+/template/node_modules
 /.pnp
 .pnp.js
 
 # testing
 /coverage
+
+# vite
+/.vite
+/template/.vite
+/template/dist
 
 # next.js
 /.next/

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Graphitti"
+  short_description: "Use the repo visual template for new Maker-style graphics."
+  default_prompt: "Use the graphitti skill in this repo to create or update visuals from the stored template."
